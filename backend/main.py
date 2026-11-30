@@ -4,6 +4,7 @@ from pydantic import BaseModel, Field
 
 app = FastAPI()
 
+# pydantic model for experiment creation
 class ExperimentCreate(BaseModel):
     name: str = Field(min_length=1)
     scientist: str = Field(min_length=1)

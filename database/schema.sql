@@ -1,0 +1,10 @@
+
+CREATE TABLE experiments (
+    id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    name VARCHAR(200) NOT NULL,
+    scientist VARCHAR(100) NOT NULL,
+    sample_id VARCHAR(50) NOT NULL,
+    temperature_c DOUBLE PRECISION NOT NULL,
+    duration_hours INTEGER NOT NULL CHECK (duration_hours > 0),
+    created_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
