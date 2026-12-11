@@ -1,22 +1,18 @@
 
 from fastapi import Depends, FastAPI, HTTPException
-from pydantic import BaseModel, Field
 from sqlalchemy import select
 from sqlalchemy.orm import Session
-
+from analytics import router as analytics_router
 from database import get_db
 from models import Experiment
+from schemas import (
+    ExperimentCreate,
+    ExperimentUpdate,
+    ExperimentResponse
+)
 
 app = FastAPI()
-
-
-class ExperimentCreate(BaseModel):
-    name: str = Field(min_length=1)
-    scientist: str = Field(min_length=1)
-    sample_id: str = Field(min_length=1)
-    temperature_c: float
-    duration_hours: int = Field(gt=0)
-
+app.include_router(analytics_router)
 
 @app.get("/")
 def home():
@@ -60,3 +56,46 @@ def get_experiment(
         )
 
     return experiment
+
+
+@app.put(
+    "/experiments/{experiment_id}",
+    response_model=ExperimentResponse
+)
+def update_experiment(
+    experiment_id: int,
+    data: ExperimentUpdate,
+    db: Session = Depends(get_db)
+):
+    experiment = db.get(Experiment, experiment_id)
+
+    if experiment is None:
+        raise HTTPException(
+            status_code=404,
+            detail="Experiment not found"
+        )
+
+    for field, value in data.model_dump().items():
+        setattr(experiment, field, value)
+
+    db.commit()
+    db.refresh(experiment)
+
+    return experiment
+
+
+@app.delete("/experiments/{experiment_id}", status_code=204)
+def delete_experiment(
+    experiment_id: int,
+    db: Session = Depends(get_db)
+):
+    experiment = db.get(Experiment, experiment_id)
+
+    if experiment is None:
+        raise HTTPException(
+            status_code=404,
+            detail="Experiment not found"
+        )
+
+    db.delete(experiment)
+    db.commit()

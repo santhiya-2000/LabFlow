@@ -6,6 +6,7 @@ from sqlalchemy import (
     CheckConstraint,
     DateTime,
     Float,
+    ForeignKey,
     Identity,
     Integer,
     String,
@@ -66,3 +67,21 @@ class Experiment(Base):
     __table_args__ = (
         CheckConstraint("duration_hours > 0"),
     )
+
+class Measurement(Base):
+    __tablename__ = "measurements"
+
+    id: Mapped[int] = mapped_column(
+        BigInteger, Identity(always=True), primary_key=True
+    )
+    experiment_id: Mapped[int] = mapped_column(
+        BigInteger, ForeignKey("experiments.id"), nullable=False
+    )
+    measurement_type: Mapped[str] = mapped_column(String(100))
+    measurement_value: Mapped[float] = mapped_column(Float)
+    measurement_unit: Mapped[str] = mapped_column(String(30))
+    recorded_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True),
+        server_default=func.current_timestamp()
+    )
+
