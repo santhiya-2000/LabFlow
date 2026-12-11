@@ -5,6 +5,7 @@ from sqlalchemy.orm import Session
 from analytics import router as analytics_router
 from database import get_db
 from models import Experiment
+from sqlalchemy.exc import SQLAlchemyError
 from schemas import (
     ExperimentCreate,
     ExperimentUpdate,
@@ -26,11 +27,20 @@ def create_experiment(
 ):
     new_experiment = Experiment(**experiment.model_dump())
 
-    db.add(new_experiment)
-    db.commit()
-    db.refresh(new_experiment)
+    
+    try:
+        db.add(new_experiment)
+        db.commit()
+        db.refresh(new_experiment)
+    except SQLAlchemyError as error:
+        db.rollback()
+        raise HTTPException(
+            status_code=500,
+            detail="Unable to create experiment"
+        ) from error
 
     return new_experiment
+
 
 
 @app.get("/experiments")
@@ -78,10 +88,19 @@ def update_experiment(
     for field, value in data.model_dump().items():
         setattr(experiment, field, value)
 
-    db.commit()
-    db.refresh(experiment)
+    
+    try:
+        db.commit()
+        db.refresh(experiment)
+    except SQLAlchemyError as error:
+        db.rollback()
+        raise HTTPException(
+            status_code=500,
+            detail="Unable to update experiment"
+        ) from error
 
     return experiment
+
 
 
 @app.delete("/experiments/{experiment_id}", status_code=204)
@@ -97,5 +116,14 @@ def delete_experiment(
             detail="Experiment not found"
         )
 
-    db.delete(experiment)
-    db.commit()
+    
+    try:
+        db.delete(experiment)
+        db.commit()
+    except SQLAlchemyError as error:
+        db.rollback()
+        raise HTTPException(
+            status_code=500,
+            detail="Unable to delete experiment"
+        ) from error
+
