@@ -513,3 +513,197 @@ tbody tr:hover {
   .kpi-grid { grid-template-columns: 1fr; }
   .chart-row { grid-template-columns: 1fr; }
 }
+
+/* LABFLOW — ORANGE / GREY RESEARCH THEME */
+
+:root {
+  --accent: #d96b28;
+  --accent-dark: #ad4c17;
+  --charcoal: #34363b;
+  --text: #383d43;
+  --muted: #717780;
+  --border: #e1e2e5;
+  --surface: #ffffff;
+  --background: #f5f5f5;
+
+  color: var(--text);
+  background: var(--background);
+}
+
+/* Navigation */
+.sidebar {
+  background: #34363b;
+}
+
+.brand-icon {
+  background: linear-gradient(135deg, #e98443, #c75c1d);
+}
+
+.sidebar-nav a {
+  color: #d0d1d4;
+}
+
+.sidebar-nav a:hover {
+  background: #494b50;
+}
+
+.sidebar-nav a.active {
+  color: #ffffff;
+  background: #5b4438;
+  box-shadow: inset 3px 0 var(--accent);
+}
+
+.sidebar-bottom {
+  border-color: #56585d;
+}
+
+.status-dot {
+  background: var(--accent);
+}
+
+/* Top navigation */
+.topbar {
+  background: #ffffff;
+  border-color: var(--border);
+}
+
+.environment-tag {
+  background: #fff0e4;
+  color: #ae531b;
+}
+
+.avatar {
+  background: #eeeeef;
+  color: #44474d;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(
+    110deg,
+    #35373c 0%,
+    #4a4644 65%,
+    #ad592c 100%
+  );
+}
+
+.hero-eyebrow {
+  color: #ffc08d;
+}
+
+.hero p {
+  color: #efeaE6;
+}
+
+.molecule-circle {
+  background: #df864b;
+  border-color: #ffb478;
+}
+
+.molecule-line {
+  background: #ffb478;
+}
+
+/* Cards and content */
+.main-content section {
+  background: #ffffff;
+  border-color: var(--border);
+  box-shadow: 0 4px 16px rgba(35, 35, 35, 0.035);
+}
+
+.main-content section h2,
+.main-content section h3 {
+  color: #383b40;
+}
+
+.main-content section p {
+  color: var(--muted);
+}
+
+/* Forms */
+form {
+  background: #fafafa;
+  border-color: var(--border);
+}
+
+form label,
+section > label {
+  color: #484c52;
+}
+
+form input,
+section > label input {
+  border-color: #d4d6d9;
+  color: var(--text);
+}
+
+form input:focus,
+section > label input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px #ffead9;
+}
+
+/* Buttons */
+button {
+  background: var(--accent);
+  color: white;
+}
+
+button:hover:not(:disabled) {
+  background: var(--accent-dark);
+}
+
+button[type="button"] {
+  background: #efeff0;
+  color: #4a4d52;
+}
+
+button[type="button"]:hover:not(:disabled) {
+  background: #dedfe1;
+}
+
+/* Tables */
+th {
+  background: #f0f0f1;
+  color: #565b61;
+}
+
+td {
+  border-bottom-color: #ebebed;
+  color: #4a4f55;
+}
+
+tbody tr:hover {
+  background: #fff8f2;
+}
+
+/* Analytics KPI cards */
+.kpi-card {
+  border-color: #e5e2df;
+  background: linear-gradient(
+    145deg,
+    #ffffff,
+    #fcf6f1
+  );
+}
+
+.kpi-card h3 {
+  color: #76777b !important;
+}
+
+.kpi-card strong {
+  color: #be5b20;
+}
+
+/* Analytics bars */
+.bar-track {
+  background: #eeedef;
+}
+
+.bar-fill {
+  background: linear-gradient(
+    90deg,
+    #c65b20,
+    #ed9a55
+  );
+}

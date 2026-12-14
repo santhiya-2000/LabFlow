@@ -1,5 +1,33 @@
 experiment_id,experiment_name,scientist,sample_id,measurement_type,measurement_unit,reading_count,avg_value,min_value,max_value
-1,null,null,null,Antibody Concentration,mg/L,2,12.8,12.5,13.1
-1,Antibody Stability Test,Santhiya,AB-001,Antibody Concentration,mg/L,2,12.8,12.5,13.1
-3,Antibody Stability Test,Santhiya,AB-003,Antibody Concentration,mg/L,2,12,11.8,12.2
-3,null,null,null,Antibody Concentration,mg/L,2,12,11.8,12.2
+34,Protein Characterization - Run 28,Dr. Alex Morgan,SYN-LAB-028,Protein Purity,%,8,93.85,90.489,98.013
+13,Cell Culture Assessment - Run 07,Dr. Maya Chen,SYN-LAB-007,Cell Viability,%,8,91.41,87.916,96.448
+19,Protein Characterization - Run 13,Dr. Maya Chen,SYN-LAB-013,Protein Purity,%,8,96.3,92.903,99.209
+28,Cell Culture Assessment - Run 22,Dr. Alex Morgan,SYN-LAB-022,Cell Viability,%,8,93.38,90.711,94.989
+21,Buffer Optimization - Run 15,Dr. Priya Raman,SYN-LAB-015,Buffer pH,pH,8,7.25,6.652,7.567
+16,Buffer Optimization - Run 10,Dr. Alex Morgan,SYN-LAB-010,Buffer pH,pH,8,7.16,6.697,7.583
+32,Antibody Stability - Run 26,Dr. James Wilson,SYN-LAB-026,Antibody Concentration,mg/L,8,19.01,15.6,22.455
+10,Spectrophotometric Analysis - Run 04,Dr. Alex Morgan,SYN-LAB-004,Optical Density,AU,8,0.76,0.457,0.981
+24,Protein Characterization - Run 18,Dr. Daniel Kim,SYN-LAB-018,Protein Purity,%,8,94.95,91.891,97.269
+20,Spectrophotometric Analysis - Run 14,Dr. James Wilson,SYN-LAB-014,Optical Density,AU,8,0.86,0.566,1.181
+27,Antibody Stability - Run 21,Dr. Priya Raman,SYN-LAB-021,Antibody Concentration,mg/L,8,18.25,12.482,21.56
+29,Protein Characterization - Run 23,Dr. Elena Garcia,SYN-LAB-023,Protein Purity,%,8,95.31,90.553,100
+31,Buffer Optimization - Run 25,Dr. Maya Chen,SYN-LAB-025,Buffer pH,pH,8,7.07,6.828,7.374
+1,Antibody Stability Test,Santhiya,AB-001,Antibody Concentration,mg/L,4,12.8,12.5,13.1
+15,Spectrophotometric Analysis - Run 09,Dr. Priya Raman,SYN-LAB-009,Optical Density,AU,8,0.79,0.574,0.962
+33,Cell Culture Assessment - Run 27,Dr. Priya Raman,SYN-LAB-027,Cell Viability,%,8,91.27,86.382,99.455
+18,Cell Culture Assessment - Run 12,Dr. Daniel Kim,SYN-LAB-012,Cell Viability,%,8,89.91,80.503,97.4
+30,Spectrophotometric Analysis - Run 24,Dr. Daniel Kim,SYN-LAB-024,Optical Density,AU,8,0.94,0.76,1.017
+17,Antibody Stability - Run 11,Dr. Elena Garcia,SYN-LAB-011,Antibody Concentration,mg/L,8,15.81,10.147,18.292
+26,Buffer Optimization - Run 20,Dr. James Wilson,SYN-LAB-020,Buffer pH,pH,8,7.36,7.063,7.65
+3,Antibody Stability Test,Santhiya,AB-003,Antibody Concentration,mg/L,4,12,11.8,12.2
+35,Spectrophotometric Analysis - Run 29,Dr. Elena Garcia,SYN-LAB-029,Optical Density,AU,8,0.83,0.684,1.04
+11,Buffer Optimization - Run 05,Dr. Elena Garcia,SYN-LAB-005,Buffer pH,pH,8,7.19,6.762,7.787
+14,Protein Characterization - Run 08,Dr. James Wilson,SYN-LAB-008,Protein Purity,%,8,94.37,90.843,97.212
+22,Antibody Stability - Run 16,Dr. Alex Morgan,SYN-LAB-016,Antibody Concentration,mg/L,8,18.09,13.293,22.344
+8,Cell Culture Assessment - Run 02,Dr. James Wilson,SYN-LAB-002,Cell Viability,%,8,89.8,85.117,96.398
+12,Antibody Stability - Run 06,Dr. Daniel Kim,SYN-LAB-006,Antibody Concentration,mg/L,8,16.85,13.908,20.398
+7,Antibody Stability - Run 01,Dr. Maya Chen,SYN-LAB-001,Antibody Concentration,mg/L,8,17.32,14.24,19.072
+9,Protein Characterization - Run 03,Dr. Priya Raman,SYN-LAB-003,Protein Purity,%,8,96.29,93.272,99.161
+23,Cell Culture Assessment - Run 17,Dr. Elena Garcia,SYN-LAB-017,Cell Viability,%,8,90.86,85.973,97.269
+25,Spectrophotometric Analysis - Run 19,Dr. Maya Chen,SYN-LAB-019,Optical Density,AU,8,0.84,0.591,0.981
+36,Buffer Optimization - Run 30,Dr. Daniel Kim,SYN-LAB-030,Buffer pH,pH,8,7.31,6.916,7.856

@@ -2,3 +2,33 @@ id,name,scientist,sample_id
 1,Antibody Stability Test,Santhiya,AB-001
 3,Antibody Stability Test,Santhiya,AB-003
 4,test3,jane doe,7
+7,Antibody Stability - Run 01,Dr. Maya Chen,SYN-LAB-001
+8,Cell Culture Assessment - Run 02,Dr. James Wilson,SYN-LAB-002
+9,Protein Characterization - Run 03,Dr. Priya Raman,SYN-LAB-003
+10,Spectrophotometric Analysis - Run 04,Dr. Alex Morgan,SYN-LAB-004
+11,Buffer Optimization - Run 05,Dr. Elena Garcia,SYN-LAB-005
+12,Antibody Stability - Run 06,Dr. Daniel Kim,SYN-LAB-006
+13,Cell Culture Assessment - Run 07,Dr. Maya Chen,SYN-LAB-007
+14,Protein Characterization - Run 08,Dr. James Wilson,SYN-LAB-008
+15,Spectrophotometric Analysis - Run 09,Dr. Priya Raman,SYN-LAB-009
+16,Buffer Optimization - Run 10,Dr. Alex Morgan,SYN-LAB-010
+17,Antibody Stability - Run 11,Dr. Elena Garcia,SYN-LAB-011
+18,Cell Culture Assessment - Run 12,Dr. Daniel Kim,SYN-LAB-012
+19,Protein Characterization - Run 13,Dr. Maya Chen,SYN-LAB-013
+20,Spectrophotometric Analysis - Run 14,Dr. James Wilson,SYN-LAB-014
+21,Buffer Optimization - Run 15,Dr. Priya Raman,SYN-LAB-015
+22,Antibody Stability - Run 16,Dr. Alex Morgan,SYN-LAB-016
+23,Cell Culture Assessment - Run 17,Dr. Elena Garcia,SYN-LAB-017
+24,Protein Characterization - Run 18,Dr. Daniel Kim,SYN-LAB-018
+25,Spectrophotometric Analysis - Run 19,Dr. Maya Chen,SYN-LAB-019
+26,Buffer Optimization - Run 20,Dr. James Wilson,SYN-LAB-020
+27,Antibody Stability - Run 21,Dr. Priya Raman,SYN-LAB-021
+28,Cell Culture Assessment - Run 22,Dr. Alex Morgan,SYN-LAB-022
+29,Protein Characterization - Run 23,Dr. Elena Garcia,SYN-LAB-023
+30,Spectrophotometric Analysis - Run 24,Dr. Daniel Kim,SYN-LAB-024
+31,Buffer Optimization - Run 25,Dr. Maya Chen,SYN-LAB-025
+32,Antibody Stability - Run 26,Dr. James Wilson,SYN-LAB-026
+33,Cell Culture Assessment - Run 27,Dr. Priya Raman,SYN-LAB-027
+34,Protein Characterization - Run 28,Dr. Alex Morgan,SYN-LAB-028
+35,Spectrophotometric Analysis - Run 29,Dr. Elena Garcia,SYN-LAB-029
+36,Buffer Optimization - Run 30,Dr. Daniel Kim,SYN-LAB-030
