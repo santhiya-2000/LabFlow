@@ -364,5 +364,7 @@ LabFlow uses synthetic scientific data and is not intended for clinical decision
 ## Author
 
 Santhiya Venkatesh
+Aimen Ahmad
+Fariba Rahimi
 
 [GitHub — LabFlow](https://github.com/santhiya-2000/LabFlow)
